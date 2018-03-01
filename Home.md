@@ -5,6 +5,7 @@ Hello i'm LELEGEPA and my first project will be that I want to continue the 5. A
 Steps
 -----
 
-1. First build the main board with a breadboard and an Arduino
-1. Second download the software
-1. Third 
+1. Build the main board with a breadboard and an Arduino
+1. Download the software
+1. Start your first project
+1. Go to the next project and continue until your at the fith
